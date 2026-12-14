@@ -9,7 +9,7 @@
 </head>
 <body>
 <!-- Last Update -->
-<div class="last-update">Last Updated: November 10, 2026</div>
+<div class="last-update">Last Updated: December 14, 2026</div>
 <div class="container">
 <div class="searchbar">
     <div class="search-container">
@@ -64,20 +64,20 @@
 
 <script src="./opencc/dist/umd/full.js"></script>
 <script>
-    const websiteOrder = ["🔍 鹹魚", "🔍 獨播庫", "🔍 茅台", "🔍 豆瓣", "🔍 紅牛", "🔍 西瓜",
-                "🔍 電影天堂", "🔍 如意", "🔍 櫻花", "🔍 貓眼", "🔍 非凡", "🔍 u酷", "🔍 天涯"];
+    const websiteOrder = ["🔍 鹹魚", "🔍 獨播庫", "🔍 紅牛", "🔍 魔都", "🔍 西瓜", "🔍 電影天堂", 
+						  "🔍 如意", "🔍 芒果", "🔍 吉吉", "🔍 櫻花", "🔍 貓眼", "🔍 非凡", "🔍 u酷", "🔍 天涯"];
 
     // Fallback search sites (with Simplified Chinese support)
     const fallbackSearchSites = {
         "🔍 鹹魚": "https://www.jxw888.cn/?wd=",
 		"🔍 獨播庫": "https://www.dbku.tv/vodsearch/-------------.html?wd=",
-        "🔍 速播": "https://www.subozy.com/index.php/vod/search.html?wd=",
-        "🔍 茅台": "https://mtzy.me/vod/mysearch.html?wd=",
-        "🔍 豆瓣": "https://www.dbzy1.com/vodsearch/-------------.html?wd=",
         "🔍 紅牛": "https://hongniuzy.com/index.php/vod/search.html?wd=",
+		"🔍 魔都": "https://moduzy.com/search/-------------/?wd=",
         "🔍 西瓜": "https://xgzy.tv/index.php/vod/search.html?wd=",
         "🔍 電影天堂": "https://dyttzyw.tv/index.php/vod/search.html?wd=",
         "🔍 如意": "https://www.ryzyw.com/index.php/vod/search.html?wd=",
+		"🔍 芒果": "https://mgzy3.tv/index.php/vod/search.html?wd=",
+		"🔍 吉吉": "https://jjzy.tv/index.php/vod/search.html?wd=",
         "🔍 櫻花": "https://yhzy.cc/index.php/vod/search.html?wd=",
         "🔍 貓眼": "https://www.maoyanzy.com/index.php/vod/search.html?wd=",
         "🔍 非凡": "http://ffzy1.tv/index.php/vod/search.html?wd=",
@@ -104,12 +104,13 @@
     const resourceURL = [
 		{ name: "🌍 鹹魚影視", url: "https://www.jxw888.cn/list/13.html" },
 		{ name: "🌍 獨播庫", url: "https://www.dbku.tv/vodshow/13-----------.html" },
-		{ name: "🌍 茅台資源", url: "https://mtzy.me/vodtype/13.html?ac=detail" },
-		{ name: "🌍 豆瓣資源", url: "https://www.dbzy1.com/vodtype/13.html?ac=detail" },
 		{ name: "🌍 紅牛資源", url: "https://hongniuzy.com/index.php/vod/type/id/sCCCCS.html?ac=detail" },
+        { name: "🌍 魔都資源", url: "https://moduzy.com/list26/" },
 		{ name: "🌍 西瓜資源", url: "https://xgzy.tv/index.php/vod/type/id/13.html" },
 		{ name: "🌍 電影天堂", url: "https://dyttzyw.tv/index.php/vod/type/id/13.html" },
 		{ name: "🌍 如意資源", url: "https://www.ryzyw.com/index.php/vod/type/id/13.html" },
+		{ name: "🌍 芒果資源", url: "https://mgzy3.tv/index.php/vod/type/id/33.html" },
+		{ name: "🌍 吉吉資源", url: "https://jjzy.tv/index.php/vod/type/id/13.html" },
 		{ name: "🌍 櫻花資源", url: "https://yhzy.cc/index.php/vod/type/id/13.html" },
 		{ name: "🌍 貓眼資源", url: "https://www.maoyanzy.com/index.php/vod/show/id/13.html" },
 		{ name: "🌍 非凡資源", url: "http://ffzy1.tv/index.php/vod/type/id/13.html" },
@@ -168,7 +169,6 @@
         { name: "🔍 無盡資源", url: "https://www.wujinzy.com/vodsearch/-------------.html?wd=" },
         { name: "🔍 百度資源", url: "https://bdzy1.com/index.php/vod/search.html?wd=" },
         { name: "🔍 虎牙資源", url: "https://huyazy.com/index.php/vod/search.html?wd=" },
-        { name: "🔍 魔都資源", url: "https://moduzy.com/search/-------------/?wd=" },
         { name: "🔍 最大資源", url: "https://api.zuidapi.com/index.php/vod/search.html?wd=" },
         { name: "🔍 優質資源", url: "https://www.hdzyk.com/index.php?m=vod-search&wd=" },
         { name: "🔍 愛奇藝資源", url: "https://iqiyizy.cc/index.php/vod/search.html?wd=" },
@@ -177,7 +177,8 @@
         { name: "🔍 360資源", url: "https://360zy.com/vodsearch/-------------.html?wd=" },
         { name: "🔍 量子資源", url: "https://lzizy.net/lz/lz.html?key=" },
         { name: "🔍 暴風資源", url: "https://bfzy.tv/index.php/vod/search.html?wd=" },
-        { name: "🔍 極速資源", url: "https://www.jisuzy.com/index.php/vod/search.html?wd=" }
+        { name: "🔍 極速資源", url: "https://www.jisuzy.com/index.php/vod/search.html?wd=" },
+		{ name: "🔍 巨量資源", url: "https://juliang.app/library?keyword=" }
     ];
 
     const captchaURL = [
@@ -189,7 +190,6 @@
         { name: "🌍 無盡資源", url: "https://www.wujinzy.com/vodtype/13.html" },
         { name: "🌍 百度資源", url: "https://bdzy1.com/index.php/vod/type/id/13.html" },
         { name: "🌍 虎牙資源", url: "https://huyazy.com/index.php/vod/type/id/20.html?ac=detail" },
-        { name: "🌍 魔都資源", url: "https://moduzy.com/list26/" },
         { name: "🌍 最大資源", url: "https://zuidazy.me/vodtype/13.html" },
         { name: "🌍 優質資源", url: "https://www.hdzyk.com/?m=vod-type-id-12.html" },
         { name: "🌍 愛奇藝資源", url: "https://iqiyizy.cc/index.php/vod/type/id/26.html" },
@@ -198,7 +198,8 @@
         { name: "🌍 360資源", url: "https://360zy.com/vodtype/13.html" },
         { name: "🌍 量子資源", url: "https://lzizy.net/index.php/vod/type/id/13.html" },
         { name: "🌍 暴風資源", url: "https://bfzy.tv/index.php/vod/type/id/31.html" },
-        { name: "🌍 極速資源", url: "https://www.jisuzy.com/index.php/vod/type/id/20.html?ac=detail" }
+        { name: "🌍 極速資源", url: "https://www.jisuzy.com/index.php/vod/type/id/20.html?ac=detail" },
+		{ name: "🌍 巨量資源", url: "https://juliang.app/library?category=201" }
     ];
 
     const englishResources = [
